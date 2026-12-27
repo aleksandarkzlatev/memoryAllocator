@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="memoryAllocator/memoryAllocator.vcxproj" Id="96588e48-d474-4309-a279-6b2e7b1a561c" />
+</Solution>
